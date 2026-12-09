@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Total Relining hjälper villaägare, bostadsrättsföreningar och fastighetsägare med relining och rörinspektion i Storstockholm.">
+  <title>Total Relining | Ett smartare sätt att förnya avloppen</title>
+  <style>
+    :root{--ink:#153b65;--deep:#0d2744;--green:#164f85;--lime:#e8f2f9;--paper:#f8fafc;--white:#fff;--line:#d7e2eb;--muted:#586d7d;--orange:#ed6b2e}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;overflow-x:clip}
+    body{margin:0;color:var(--ink);background:var(--paper);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+    .wrap{width:min(1360px,calc(100% - 96px));margin:auto}
+    .topbar{background:var(--deep);color:#e8eee1;font-size:12px;letter-spacing:.03em}
+    .topbar .wrap{height:36px;display:flex;align-items:center;justify-content:space-between}
+    .topbar strong{font-weight:500}.topbar a{font-weight:700}
+    header{background:var(--paper)}
+    .nav{height:88px;display:flex;align-items:center;justify-content:space-between;gap:32px}
+    .brand{display:flex;align-items:center;gap:13px}
+    .brand-mark{width:42px;height:42px;display:grid;place-items:center;flex:none;color:var(--lime)}
+    .brand-mark svg{width:100%;height:100%;display:block}
+    .brand-name{font-weight:700;font-size:20px;letter-spacing:-.035em;line-height:1}.brand-name span{display:block;font-size:9px;font-weight:600;letter-spacing:.18em;margin-top:7px;opacity:.8}
+    .nav-links{display:flex;align-items:center;gap:36px;font-size:13px;font-weight:700}
+    .nav-links a:not(.nav-cta):hover{text-decoration:underline;text-underline-offset:5px}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:30px;background:var(--ink);color:white;padding:16px 21px;font-size:13px;font-weight:700;transition:background .2s}
+    .nav-cta:hover,.button:hover{background:#365951}
+    .hero{background:var(--paper);padding:26px 0 0}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;min-height:570px}
+    .hero-copy{padding:61px 8% 65px 0;display:flex;flex-direction:column;align-items:flex-start}
+    .eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(50px,5.3vw,78px);line-height:1.04;letter-spacing:-.065em;font-weight:700;margin:30px 0 24px;max-width:680px}
+    h1 em{font-family:inherit;font-style:normal;font-weight:700;letter-spacing:inherit}
+    .hero-copy>p{font-size:16px;line-height:1.75;color:#596b63;max-width:460px}
+    .hero-actions{display:flex;gap:27px;align-items:center;margin-top:34px}
+    .text-link{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:16px 21px;background:#fff;color:var(--ink);font-size:13px;font-weight:700;transition:background .2s}
+    .text-link:hover{background:#e2e8e1}
+    .hero-art{position:relative;overflow:hidden;background:#d6ddd1;min-height:450px}
+    .hero-art svg{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+    .art-label{position:absolute;right:24px;bottom:24px;background:var(--paper);padding:15px 19px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:16px;align-items:center;font-weight:700}
+    .art-label span{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+    .hero-bottom{display:flex;align-items:center;justify-content:space-between;padding:27px 0;border-bottom:1px solid var(--line);font-size:12px;color:#607067}
+    .hero-bottom b{color:var(--ink)}
+    .hero-bottom .scroll{letter-spacing:.13em;text-transform:uppercase;font-size:10px;font-weight:bold}
+    section{scroll-margin-top:100px}
+    .services{padding:112px 0 120px}
+    .section-heading{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:50px}
+    .section-heading h2,.about h2,.contact h2{font-size:clamp(38px,4vw,58px);letter-spacing:-.055em;line-height:1.1;margin-top:19px}
+    .section-heading p{max-width:450px;color:#66736c;line-height:1.75;font-size:15px;margin-left:auto}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bec9bd;border-bottom:1px solid #bec9bd}
+    .card{padding:30px 32px 38px 0;min-height:290px;display:flex;flex-direction:column}
+    .card+ .card{border-left:1px solid #bec9bd;padding-left:32px}
+    .card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:50px;color:#728177;font-size:11px;letter-spacing:.12em}
+    .icon{width:43px;height:43px;display:grid;place-items:center;border:1px solid #aebcb1;border-radius:50%;color:var(--green)}
+    .icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+    .card h3{font-size:20px;letter-spacing:-.035em;margin-bottom:13px}
+    .card p{color:#66736c;font-size:14px;line-height:1.7;max-width:340px}
+    .about{background:var(--green);color:white;padding:110px 0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:11%;align-items:center}
+    .about-visual{min-height:420px;position:relative;background:#b8c5ae;overflow:hidden}
+    .about-visual svg{position:absolute;width:100%;height:100%;inset:0}
+    .about .eyebrow{color:#d8e6a3}.about h2{max-width:520px}
+    .about-copy>p{font-size:15px;line-height:1.8;color:#d4dfd4;margin-top:24px;max-width:480px}
+    .benefits{margin-top:32px;border-top:1px solid #779086}
+    .benefit{display:flex;align-items:center;gap:15px;padding:17px 0;border-bottom:1px solid #779086;font-size:13px;font-weight:700}
+    .benefit span{color:var(--lime);font-size:18px}
+    .audience{padding:105px 0}
+    .audience-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .audience-intro{max-width:450px}.audience-intro h2{font-size:clamp(38px,4vw,55px);line-height:1.1;letter-spacing:-.055em;margin:19px 0}
+    .audience-intro p{color:#66736c;line-height:1.75;font-size:15px}
+    .audience-list{border-top:1px solid var(--line)}
+    .audience-item{display:flex;gap:28px;padding:25px 0;border-bottom:1px solid var(--line)}
+    .audience-item>span{font-size:11px;color:#87968a}
+    .audience-item h3{font-size:18px;letter-spacing:-.03em;margin-bottom:8px}
+    .audience-item p{font-size:14px;color:#66736c;line-height:1.6}
+    .contact{background:var(--lime);padding:85px 0}
+    .contact-grid{display:flex;align-items:end;justify-content:space-between;gap:35px}
+    .contact h2{max-width:660px}
+    .contact p{margin-top:20px;color:#53634d;line-height:1.7;font-size:15px}
+    .contact .button{flex-shrink:0}
+    footer{background:var(--deep);color:#e9f0e5;padding:57px 0 25px}
+    .footer-main{display:flex;justify-content:space-between;gap:35px;padding-bottom:55px}
+    footer .brand-mark{border-color:#e9f0e5}footer .brand-name{font-size:20px}
+    .footer-details{font-size:13px;line-height:1.9;color:#b9c9bb}
+    .footer-details strong{color:white;display:block}
+    .footer-bottom{border-top:1px solid #40524e;padding-top:21px;display:flex;justify-content:space-between;gap:15px;color:#aabbb0;font-size:11px}
+    .hero-grid{position:relative;display:flex;min-height:600px;overflow:hidden;isolation:isolate;background:#132527}
+    .hero-grid::before{content:"";position:absolute;inset:-12% 0;z-index:-1;background:linear-gradient(90deg,rgba(10,25,28,.94) 0%,rgba(10,25,28,.72) 48%,rgba(10,25,28,.24) 100%),url("rorarbete-pexels.jpg") center 48% / cover;transform:translateY(var(--hero-shift,0px));will-change:transform}
+    .hero-animate .hero-copy > *{animation:hero-enter .9s cubic-bezier(.2,.7,.2,1) both}
+    .hero-animate .hero-copy h1{animation-delay:.15s}
+    .hero-animate .hero-copy > p{animation-delay:.3s}
+    .hero-animate .hero-actions{animation-delay:.45s}
+    @keyframes hero-enter{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+    .hero-copy{position:relative;padding:80px 7%;color:#fff;max-width:760px}
+    .hero-copy>p{color:#e1e9e2}
+    .hero-copy .button{background:var(--lime);color:var(--ink)}
+    .hero-copy .button:hover{background:#e8f0c4}
+    .hero-art{display:none}
+    .about-visual{position:relative;display:block;min-height:420px;background:#172b2d;isolation:isolate}
+    .about-visual video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.55) contrast(1.05)}
+    .about-visual::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,31,31,.38),rgba(13,31,31,.15) 48%,rgba(13,31,31,.85)),linear-gradient(90deg,rgba(13,31,31,.3),transparent)}
+    .media-frame{position:absolute;inset:22px;border:1px solid rgba(226,240,217,.3);z-index:1;pointer-events:none}
+    .media-label{position:absolute;left:42px;top:42px;z-index:2;display:flex;align-items:center;gap:10px;color:#e5efdd;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    .media-label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime)}
+    .media-title{position:absolute;left:42px;right:42px;bottom:40px;z-index:2;color:#fff}
+    .media-title span{display:block;color:#d8e6a3;font-size:10px;font-weight:700;letter-spacing:.16em;margin-bottom:12px}
+    .media-title strong{display:block;font-size:clamp(23px,2.4vw,36px);line-height:1.1;letter-spacing:-.04em}
+    header{position:fixed;top:0;left:0;right:0;z-index:3;background:transparent;color:#fff;transition:background .25s,box-shadow .25s}
+    header.is-scrolled{background:rgba(19,37,39,.97);box-shadow:0 4px 20px rgba(0,0,0,.12)}
+    header .brand-mark{border-color:#fff}
+    header .nav-cta{background:var(--lime);color:var(--ink)}
+    header .nav-cta:hover{background:#e8f0c4}
+    .hero{padding:0}
+    .hero>.wrap{width:100%;max-width:none}
+    .hero-grid{min-height: min(760px, 100vh)}
+    .hero-copy{padding:160px max(7%, calc((100% - 1264px) / 2)) 90px}
+    .hero-bottom{width:min(1360px,calc(100% - 96px));margin:auto}
+    .services{background:#f3f4ee;padding:110px 0 120px}
+    .services .section-heading{margin-bottom:55px}
+    .services .section-heading h2{max-width:620px}
+    .services .section-heading p{border-left:2px solid #b8cba2;padding-left:22px}
+    .cards{gap:16px;border:0}
+    .card,.card+.card{position:relative;min-height:320px;padding:32px;background:#fff;border:1px solid #dfe5dc;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-5px);border-color:#aabfa3;box-shadow:0 16px 35px rgba(23,43,45,.08)}
+    .card-top{margin-bottom:auto;color:#6b7c72;font-weight:700}
+    .card .icon{width:50px;height:50px;background:#edf3e6;border:0}
+    .card h3{margin:55px 0 14px;font-size:23px}
+    .card p{max-width:360px}
+    .card::after{content:"";position:absolute;left:32px;bottom:0;width:46px;height:3px;background:#b9cf8c}
+    .reveal-ready{opacity:0;transform:translateY(65px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+    :where(.section-heading,.audience-intro,.about-visual).reveal-ready{transform:translateX(-80px)}
+    :where(.about-copy,.audience-item).reveal-ready{transform:translateX(80px)}
+    :where(.card:first-child).reveal-ready{transform:translate(-55px,55px)}
+    :where(.card:nth-child(3)).reveal-ready{transform:translate(55px,55px)}
+    .reveal-ready.reveal-visible{opacity:1;transform:none}
+    .card:nth-child(2),.audience-item:nth-child(2){transition-delay:.15s}
+    .card:nth-child(3),.audience-item:nth-child(3){transition-delay:.3s}
+    .nav-cta:hover,.button:hover{background:#d85d25}
+    .text-link:hover{background:#edf4f9}
+    .hero-grid{background:#0d2744}
+    .hero-grid::before{background:linear-gradient(90deg,rgba(9,31,55,.96) 0%,rgba(9,31,55,.78) 48%,rgba(9,31,55,.34) 100%),url("rorarbete-pexels.jpg") center 48% / cover}
+    .hero-copy>p{color:#e2ebf3}
+    .hero-copy .button:hover,header .nav-cta:hover{background:#d85d25}
+    header.is-scrolled{background:rgba(13,39,68,.97)}
+    .services{background:#f1f6fa}
+    .services .section-heading p{border-color:#ed6b2e}
+    .hero-bottom,.section-heading p,.card p,.audience-intro p,.audience-item p{color:#536a7c}
+    .card,.card+.card{border-color:#dbe4ec}
+    .card:hover{border-color:#91b3cd;box-shadow:0 16px 35px rgba(11,28,48,.08)}
+    .card-top{color:#5d7181}
+    .card .icon{background:#e7f0f8}
+    .card::after{background:#ed6b2e}
+    .about .eyebrow,.media-title span{color:#ffb48e}
+    .about-copy>p{color:#d9e7f1}
+    .benefits,.benefit{border-color:#6d879e}
+    .about-visual{background:#0d2744}
+    .about-visual::after{background:linear-gradient(180deg,rgba(8,24,43,.38),rgba(8,24,43,.15) 48%,rgba(8,24,43,.85)),linear-gradient(90deg,rgba(8,24,43,.3),transparent)}
+    .media-frame{border-color:rgba(222,238,251,.3)}
+    .media-label{color:#e3eff8}
+    .contact{background:#fff0e8}
+    .contact p{color:#36556d}
+    footer{background:#0d2744;color:#e8f0f7}
+    .footer-details,.footer-bottom{color:#bdcfde}
+    .footer-bottom{border-color:#3a5369}
+    .brand-mark{width:48px;height:40px;color:var(--ink)}
+    .brand-mark .mark-blue{fill:#2877b9}
+    .brand-mark .mark-orange{fill:none;stroke:#ed6b2e}
+    .brand-name{text-transform:uppercase;letter-spacing:.015em}
+    .brand-name span{font-size:9px;letter-spacing:.11em;margin-top:5px}
+    .eyebrow::before{content:"";width:20px;height:2px;background:var(--orange)}
+    h1 em{color:#ff9a67}
+    .nav-cta,.button{background:var(--orange);color:#fff}
+    header .nav-cta{background:var(--orange);color:#fff}
+    .hero-copy .button{background:var(--orange);color:#fff}
+    .hero-copy .button:hover,header .nav-cta:hover{background:#d85d25}
+    .about{background:#123e68}
+    .benefit span{color:#ff9a67}
+    .media-label::before{background:var(--orange)}
+    .contact .button{background:var(--orange);color:#fff}
+    .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+    .card,.card+.card{display:block;min-height:0;padding:0;overflow:hidden;border:1px solid #dbe4ec;border-radius:4px}
+    .card-summary{display:flex;min-height:322px;flex-direction:column;align-items:stretch;gap:0;padding:28px;cursor:pointer;list-style:none}
+    .card-summary::-webkit-details-marker{display:none}
+    .card-summary:focus-visible{outline:3px solid var(--orange);outline-offset:-4px}
+    .card-top{margin-bottom:38px;color:#5d7181;font-weight:700}
+    .card-top>span{font-size:10px;letter-spacing:.14em}
+    .card .icon{width:54px;height:54px;background:#e7f0f8;color:var(--ink)}
+    .card h3{margin:0 0 13px;font-size:23px;line-height:1.2}
+    .card-summary>p{max-width:none;line-height:1.7}
+    .card-action{display:flex;align-items:center;gap:9px;margin-top:auto;padding-top:25px;color:var(--ink);font-size:12px;font-weight:700}
+    .card-action span:first-child{border-bottom:1px solid #ed6b2e;padding-bottom:3px}
+    .card-details{padding:0 28px 26px;border-top:1px solid #e4ebf1;background:#fbfdff}
+    .card-details p{max-width:900px;margin-top:18px;line-height:1.75}
+    .card[open]{border-color:#9bbbd4;box-shadow:0 14px 32px rgba(11,28,48,.09)}
+    .card:hover{transform:translateY(-4px);border-color:#91b3cd;box-shadow:0 14px 32px rgba(11,28,48,.08)}
+    .card::after{left:28px;width:42px}
+    .cards.reveal-ready{transform:none}
+    .cards.reveal-ready.reveal-visible{transform:none}
+    .card:hover{transform:translateX(5px)}
+    .cards.reveal-ready{transform:translateX(90px)}
+    .cards.reveal-ready.reveal-visible{transform:none}
+    @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card-summary{min-height:300px}}
+    @media(max-width:850px){.wrap{width:min(100% - 48px,1360px)}.nav-links{gap:18px}.hero-copy{padding:145px 7% 75px}.section-heading{grid-template-columns:1fr;gap:15px}.section-heading p{margin-left:0}.about-grid{gap:7%}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:74px}.brand-name{font-size:18px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:13px;font-size:11px}.hero-grid{min-height:620px}.hero-copy{padding:145px 24px 65px}.hero-copy>p{font-size:15px}h1{font-size:48px}.hero-actions{gap:20px}.hero-bottom{width:calc(100% - 36px);gap:10px;line-height:1.6}.services,.audience{padding:75px 0}.cards{grid-template-columns:1fr;gap:14px}.card-summary{min-height:0;padding:24px}.card-top{margin-bottom:25px}.card h3{font-size:21px}.card-action{padding-top:20px}.card-details{padding:0 24px 22px}.about{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:45px}.about-visual{min-height:300px}.audience-grid{grid-template-columns:1fr;gap:35px}.contact{padding:65px 0}.contact-grid{align-items:flex-start;flex-direction:column}.footer-main,.footer-bottom{flex-direction:column}.footer-main{padding-bottom:35px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal-ready,.cards.reveal-ready{opacity:1;transform:none}.hero-animate .hero-copy > *{animation:none}.hero-grid::before{transform:none;will-change:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#start" aria-label="Total Relining AB, till startsidan"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 44"><text class="mark-blue" x="10" y="39" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800" letter-spacing="-5">R</text><path class="mark-orange" d="M4 13h16c5 0 9-2 13-7-8 1-13 4-17 10l-5 23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">TOTAL<span>RELINING AB</span></span></a>
+      <nav class="nav-links" aria-label="Huvudmeny"><a href="#tjanster">Våra tjänster</a><a href="#om">Om relining</a><a href="#for-dig">För vem?</a><a class="nav-cta" href="#kontakt">Kontakta oss</a></nav>
+    </div>
+  </header>
+  <main id="start">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Relining i Storstockholm</div>
+            <h1>Förnya avloppsrören utan omfattande <em>rivning.</em></h1>
+            <p>Vi hjälper villaägare, bostadsrättsföreningar och fastighetsägare med relining, rörinspektion och spolning i Storstockholm. Vid relining förnyas rören inifrån, så att du kan bo kvar under arbetet.</p>
+            <div class="hero-actions"><a class="button" href="#kontakt">Prata med oss</a><a class="text-link" href="#om">Läs mer om relining</a></div>
+          </div>
+        </div>
+        <div class="hero-bottom"><span><b>En lösning för hela fastigheten.</b> Från villa till flerfamiljshus.</span></div>
+      </div>
+    </section>
+    <section class="services" id="tjanster">
+      <div class="wrap">
+        <div class="section-heading"><div><div class="eyebrow">Det här hjälper vi dig med</div><h2>Vi tar hand om<br>det som inte syns.</h2></div><p>Från första inspektion till förnyade rör. Vi hjälper dig att förstå skicket på dina avlopp och hitta en väg framåt.</p></div>
+        <div class="cards">
+          <details class="card"><summary class="card-summary"><div class="card-top"><span>01 / FÖRNYA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></div></div><h3>Relining med strumpmetoden</h3><p>Vi förnyar rören inifrån utan omfattande rivning.</p><div class="card-action"><span>Läs mer</span><span aria-hidden="true">→</span></div></summary><div class="card-details"><p>Efter en inspektion rengörs röret och förbereds för infodring. En flexibel, resinimpregnerad strumpa förs in och formas mot rörets insida. När materialet härdat bildas ett nytt skikt i det befintliga röret.</p><p>Metoden kan vara ett alternativ när rören är slitna men fortfarande lämpar sig för relining. Förutsättningarna bedöms från fall till fall efter inspektion.</p></div></details>
+          <details class="card"><summary class="card-summary"><div class="card-top"><span>02 / FÖRSTÄRKA</span><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 5v8a6 6 0 0 0 6 6h8M9 5v8a2 2 0 0 0 2 2h8M13 5v6h6"/></svg></div></div><h3>Grenrör &amp; fräsning</h3><p>Vi rengör rören och åtgärdar grenrör och skarvar där det behövs.</p><div class="card-action"><span>Läs mer</span><span aria-hidden="true">→</span></div></summary><div class="card-details"><p>Beläggningar och hinder kan tas bort genom rengöring och fräsning, så att rören blir lättare att undersöka och förbereda. Grenrör och skarvar kan behöva särskild förstärkning som en del av en relining.</p><p>Vilken åtgärd som passar beror på rörens material, skick och utformning. Därför börjar arbetet med att undersöka rören och bedöma behovet.</p></div></details>
+          <details class="card"><summary class="card-summary"><div class="card-top"><span>03 / UNDERSÖKA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5M8 10h4M10 8v4"/></svg></div></div><h3>Rörinspektion &amp; spolning</h3><p>Vi undersöker avloppet med kamera och hjälper till med spolning.</p><div class="card-action"><span>Läs mer</span><span aria-hidden="true">→</span></div></summary><div class="card-details"><p>En kamerainspektion visar rörens skick och kan hjälpa till att lokalisera sprickor, förskjutningar eller stopp. Det ger ett bättre underlag för att planera nästa steg.</p><p>Spolning kan användas för att rensa rören från avlagringar och lösa stopp. Om problemen återkommer kan en inspektion hjälpa till att hitta orsaken.</p></div></details>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="om">
+      <div class="wrap about-grid">
+        <div class="about-visual">
+          <video muted playsinline preload="metadata" poster="video-still-pexels.jpg" aria-hidden="true">
+            <source src="https://videos.pexels.com/video-files/7584762/7584762-hd_1920_1080_25fps.mp4" type="video/mp4">
+            <source src="rorarbete-pexels.mp4" type="video/mp4">
+          </video>
+          <div class="media-frame" aria-hidden="true"></div>
+          <div class="media-label">Rörarbete · illustration</div>
+          <div class="media-title"><span>FÖR FRAMTIDENS FASTIGHETER</span><strong>Under ytan.<br>För en enklare vardag.</strong></div>
+        </div>
+        <div class="about-copy"><div class="eyebrow">Vad är relining?</div><h2>En ny insida.<br>En enklare vardag.</h2><p>Relining innebär att avloppsrören förnyas från insidan i stället för att bytas ut genom omfattande rivning. Med strumpmetoden förs ett flexibelt material in i det befintliga röret och formas mot dess insida. När materialet har härdat bildas ett nytt skikt i röret.</p><p>Först undersöks rörens skick för att se vilken åtgärd som passar. Om relining är lämpligt kan arbetet ofta göras med mindre ingrepp i fastigheten, och de boende kan i många fall bo kvar under arbetet.</p><div class="benefits"><div class="benefit"><span>•</span> Befintliga rör förnyas inifrån</div><div class="benefit"><span>•</span> Mindre behov av omfattande rivning</div><div class="benefit"><span>•</span> Bo kvar under arbetets gång</div></div></div>
+      </div>
+    </section>
+    <section class="audience" id="for-dig">
+      <div class="wrap audience-grid"><div class="audience-intro"><div class="eyebrow">För fastigheter i alla storlekar</div><h2>Rätt hjälp, oavsett fastighet.</h2><p>Vi utgår från Sollentuna och hjälper kunder i hela Storstockholm med sina avloppsrör.</p></div>
+        <div class="audience-list"><div class="audience-item"><span>01</span><div><h3>Villaägare</h3><p>Ta hand om husets avlopp med en lösning som gör det möjligt att bo kvar. ROT-avdrag kan vara aktuellt enligt gällande regler.</p></div></div><div class="audience-item"><span>02</span><div><h3>Bostadsrättsföreningar</h3><p>Förnya avloppsrören och låt de boende fortsätta sin vardag under arbetet.</p></div></div><div class="audience-item"><span>03</span><div><h3>Fastighetsägare</h3><p>Från kamerainspektion till åtgärd hjälper vi dig att ta hand om fastighetens avloppssystem.</p></div></div></div>
+      </div>
+    </section>
+    <section class="contact" id="kontakt"><div class="wrap contact-grid"><div><div class="eyebrow">Låt oss prata om dina rör</div><h2>Redo att ta nästa steg?</h2><p>Berätta om din fastighet och vad du behöver hjälp med.</p></div><a class="button" href="tel:0722776201">Ring 072-277 62 01</a></div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-main"><a class="brand" href="#start" aria-label="Total Relining AB, till startsidan"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 44"><text class="mark-blue" x="10" y="39" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="800" letter-spacing="-5">R</text><path class="mark-orange" d="M4 13h16c5 0 9-2 13-7-8 1-13 4-17 10l-5 23" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-name">TOTAL<span>RELINING AB</span></span></a><div class="footer-details"><strong>Kontakt</strong><a href="tel:0722776201">072-277 62 01</a><br>Sollentuna · Storstockholm</div><div class="footer-details"><strong>Utforska</strong><a href="#tjanster">Våra tjänster</a><br><a href="#om">Om relining</a></div></div><div class="footer-bottom"><span>© Total Relining Oromia AB</span><span>En demo för Total Relining</span></div></div></footer>
+  <script>
+    const hero = document.querySelector('.hero-grid');
+    const heroMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (!heroMotion.matches) hero.classList.add('hero-animate');
+    let heroFramePending = false;
+    const updateHero = () => {
+      if (heroFramePending) return;
+      heroFramePending = true;
+      requestAnimationFrame(() => {
+        const shift = heroMotion.matches ? 0 : Math.min(window.scrollY * .12, hero.clientHeight * .1);
+        hero.style.setProperty('--hero-shift', `${shift}px`);
+        heroFramePending = false;
+      });
+    };
+    window.addEventListener('scroll', updateHero, { passive: true });
+    heroMotion.addEventListener('change', updateHero);
+    updateHero();
+
+    const header = document.querySelector('header');
+    const updateHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 50);
+    window.addEventListener('scroll', updateHeader, { passive: true });
+    updateHeader();
+
+    const revealTargets = document.querySelectorAll('.hero-bottom, .section-heading, .cards, .about-visual, .about-copy, .audience-intro, .audience-item, .contact-grid, .footer-main');
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    if ('IntersectionObserver' in window && !motionPreference.matches) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      revealTargets.forEach(target => {
+        target.classList.add('reveal-ready');
+        revealObserver.observe(target);
+      });
+    }
+
+    const video = document.querySelector('.about-visual video');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    video.addEventListener('timeupdate', () => {
+      if (video.currentTime >= 4.5) video.pause();
+    });
+    reducedMotion.addEventListener('change', event => {
+      if (event.matches) video.pause();
+    });
+    if (!reducedMotion.matches) {
+      video.play().catch(() => {
+        console.info('Bakgrundsfilmen kunde inte starta. Stillbilden visas istället.');
+      });
+    }
+  </script>
+</body>
+</html>
