@@ -75,11 +75,6 @@
     .audience-item>span{font-size:11px;color:#87968a}
     .audience-item h3{font-size:18px;letter-spacing:-.03em;margin-bottom:8px}
     .audience-item p{font-size:14px;color:#66736c;line-height:1.6}
-    .contact{background:var(--lime);padding:85px 0}
-    .contact-grid{display:flex;align-items:end;justify-content:space-between;gap:35px}
-    .contact h2{max-width:660px}
-    .contact p{margin-top:20px;color:#53634d;line-height:1.7;font-size:15px}
-    .contact .button{flex-shrink:0}
     footer{background:var(--deep);color:#e9f0e5;padding:57px 0 25px}
     .footer-main{display:flex;justify-content:space-between;gap:35px;padding-bottom:55px}
     footer .brand-mark{border-color:#e9f0e5}footer .brand-name{font-size:20px}
@@ -156,17 +151,11 @@
     .about-visual{background:#0d2744}
     .about-visual::after{background:linear-gradient(180deg,rgba(8,24,43,.38),rgba(8,24,43,.15) 48%,rgba(8,24,43,.85)),linear-gradient(90deg,rgba(8,24,43,.3),transparent)}
     .media-frame{border-color:rgba(222,238,251,.3)}
-    .contact{background:#fff0e8}
-    .contact p{color:#36556d}
-    .contact-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;flex-shrink:0}
-    .contact .contact-actions .contact-email{background:#fff;color:var(--ink);border:1px solid #d4e0ea}
-    .contact .contact-actions .contact-email:hover{background:#f8fbfd;color:var(--ink);border-color:#91b3cd}
     footer{background:#0d2744;color:#e8f0f7}
     .footer-details,.footer-bottom{color:#bdcfde}
     .footer-bottom{border-color:#3a5369}
     .brand-mark{width:72px;height:48px;color:var(--ink)}
     .brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
-    .contact-actions{max-width:440px;flex-shrink:1}
     @media(max-width:600px){.brand{gap:9px}.brand-mark{width:54px;height:36px}}
     .brand-mark .mark-blue{fill:#2877b9}
     .brand-mark .mark-orange{fill:none;stroke:#ed6b2e}
@@ -180,7 +169,6 @@
     .hero-copy .button:hover,header .nav-cta:hover{background:#d85d25}
     .about{background:#123e68}
     .benefit span{color:#ff9a67}
-    .contact .button{background:var(--orange);color:#fff}
     .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
     .card,.card+.card{display:block;min-height:0;padding:0;overflow:hidden;border:1px solid #dbe4ec;border-radius:4px}
     .card-summary{display:flex;min-height:322px;flex-direction:column;align-items:stretch;gap:0;padding:28px;cursor:pointer;list-style:none}
@@ -205,18 +193,30 @@
     .cards.reveal-ready.reveal-visible{transform:none}
     @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card-summary{min-height:300px}}
     @media(max-width:850px){.wrap{width:min(100% - 48px,1360px)}.nav-links{gap:18px}.hero-copy{padding:145px 7% 75px}.section-heading{grid-template-columns:1fr;gap:15px}.section-heading p{margin-left:0}.about-grid{gap:7%}}
-    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:74px}.brand-name{font-size:18px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:13px;font-size:11px}.hero-grid{min-height:620px}.hero-copy{padding:145px 24px 65px}.hero-copy>p{font-size:15px}h1{font-size:48px}.hero-actions{gap:20px}.hero-bottom{width:calc(100% - 36px);gap:10px;line-height:1.6}.services,.audience{padding:75px 0}.cards{grid-template-columns:1fr;gap:14px}.card-summary{min-height:0;padding:24px}.card-top{margin-bottom:25px}.card h3{font-size:21px}.card-action{padding-top:20px}.card-details{padding:0 24px 22px}.about{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:45px}.about-visual{min-height:300px}.audience-grid{grid-template-columns:1fr;gap:35px}.contact{padding:65px 0}.contact-grid{align-items:flex-start;flex-direction:column}.contact-actions{width:100%;flex-direction:column;align-items:stretch}.contact-actions .button{width:100%}.footer-main,.footer-bottom{flex-direction:column}.footer-main{padding-bottom:35px}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:74px}.brand-name{font-size:18px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:13px;font-size:11px}.hero-grid{min-height:620px}.hero-copy{padding:145px 24px 65px}.hero-copy>p{font-size:15px}h1{font-size:48px}.hero-actions{gap:20px}.hero-bottom{width:calc(100% - 36px);gap:10px;line-height:1.6}.services,.audience{padding:75px 0}.cards{grid-template-columns:1fr;gap:14px}.card-summary{min-height:0;padding:24px}.card-top{margin-bottom:25px}.card h3{font-size:21px}.card-action{padding-top:20px}.card-details{padding:0 24px 22px}.about{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:45px}.about-visual{min-height:300px}.audience-grid{grid-template-columns:1fr;gap:35px}.contact{padding:65px 0}.footer-main,.footer-bottom{flex-direction:column}.footer-main{padding-bottom:35px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal-ready,.cards.reveal-ready{opacity:1;transform:none}.hero-animate .hero-copy > *{animation:none}.hero-grid::before{transform:none;will-change:auto}}
   @media(min-width:601px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
     .hero-actions{flex-wrap:wrap}
     section[id]{scroll-margin-top:85px}
-    .contact-grid{display:grid;grid-template-columns:1fr 1fr;align-items:start}
-    .contact-actions{margin-top:24px;align-items:flex-start;flex-direction:column}
-    .contact .button{background:var(--ink);border:0;cursor:pointer;white-space:normal;height:auto;min-height:48px;overflow-wrap:anywhere}
-    #inquiry:not([hidden]){display:grid;gap:16px;background:white;border-radius:16px;padding:clamp(18px,3vw,40px);min-width:0;grid-template-columns:minmax(0,1fr)}
-    #inquiry label{font-size:15px;font-weight:bold}
-    #inquiry :is(input,textarea){display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #91a8ba;border-radius:6px;color:var(--deep);font:16px/1.4 Arial,sans-serif;resize:vertical}
-    #inquiry small,#fallback{line-height:1.55;overflow-wrap:anywhere}
+    .contact{color-scheme:light;background:#f3f7fa;color:var(--ink);padding:clamp(54px,7vw,104px) 0}
+    .contact-grid{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);gap:clamp(36px,7vw,112px);align-items:start;max-width:1160px}
+    .contact p{max-width:37ch;margin:18px 0 30px;font-size:17px;line-height:1.55;color:#425d75}
+    .direct{margin:0;max-width:380px;font-size:16px}
+    .direct div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;border-top:1px solid #cbd9e4;padding:16px 0}
+    .direct dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+    .direct a:hover,.direct a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+    #inquiry:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;min-width:0}
+    #inquiry>*{grid-column:1/-1}
+    #inquiry label:nth-child(-n+2){grid-column:auto}
+    #inquiry label{font-size:14px;font-weight:600}
+    #inquiry :is(input,textarea){appearance:none;color-scheme:light;display:block;width:100%;margin-top:8px;padding:13px 14px;background:#fff;color:#102e48;caret-color:#102e48;border:1px solid #aebfce;border-radius:4px;font:16px/1.4 Arial,sans-serif;resize:vertical}
+    #inquiry :is(input,textarea):focus{outline:2px solid #164f85;outline-offset:2px}
+    #inquiry textarea::placeholder{color:#60748a;opacity:1}
+    #inquiry .button{background:var(--ink);color:white;min-height:50px;border:0;border-radius:4px;font:600 16px Arial,sans-serif;cursor:pointer}
+    #inquiry .button:hover{background:#0d2744}
+    #inquiry small,#fallback{font-size:14px;line-height:1.5;color:#425d75;overflow-wrap:anywhere}
+    #inquiry small{text-align:center;margin-top:-10px}
+    @media(max-width:520px){#inquiry:not([hidden]){grid-template-columns:minmax(0,1fr);gap:16px}.direct{font-size:15px}}
     @media(max-width:850px){.contact-grid{grid-template-columns:minmax(0,1fr)}.audience-grid,.about-grid{grid-template-columns:1fr;gap:35px}}
     @media(max-width:420px){h1{font-size:clamp(32px,9.7vw,41px)}.hero-copy{padding-inline:18px}.contact .button{padding-inline:12px}.audience-item h3{overflow-wrap:anywhere}}
   </style>
@@ -237,7 +237,7 @@
             <div class="eyebrow">Relining i Storstockholm</div>
             <h1>Förnya avloppsrören utan omfattande <em>rivning.</em></h1>
             <p>Återkommande stopp eller gamla avloppsrör? Vi undersöker orsaken med kamera. Om rören går att renovera inifrån kan vi ge dem en ny insida med foder.</p>
-            <div class="hero-actions"><a class="button" href="#kontakt">Be om offert</a><a class="text-link" href="tel:+46722776201">Ring Bobo</a></div>
+            <div class="hero-actions"><a class="button" href="#kontakt">Be om offert</a><a class="text-link" href="tel:+46722776201">Ring</a></div>
           </div>
         </div>
         <div class="hero-bottom"><span><b>En lösning för hela fastigheten.</b> Från villa till flerfamiljshus.</span></div>
@@ -271,14 +271,25 @@
           <div class="audience-item"><span>04</span><div><h3>Kommuner och allmännyttan</h3><p>Planerar ni underhåll av kommunala fastigheter eller hyresbostäder? Kontakta oss om rörinspektion och relining i ert bestånd.</p></div></div></div>
       </div>
     </section>
-    <section class="contact" id="kontakt"><div class="wrap contact-grid"><div><div class="eyebrow">Låt oss prata om dina rör</div><h2>Be om offert</h2><p>Beskriv problemet eller ring oss direkt. Du behöver inte veta vilken tjänst du behöver.</p><div class="contact-actions"><a class="button" href="tel:+46722776201">Ring Bobo · 072-277 62 01</a><a class="button" href="tel:+46733999830">Ring Eskinder · 073-399 98 30</a><a class="button contact-email" href="mailto:bobo@totalrelining.se">Mejla bobo@totalrelining.se</a></div></div>
+    <section class="contact" id="kontakt">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="eyebrow">Kontakta oss</div>
+          <h2>Be om offert</h2>
+          <p>Berätta vad som händer med avloppet och var fastigheten ligger. Vi hjälper dig att bedöma nästa steg.</p>
+          <dl class="direct">
+            <div><dt>Telefon</dt><dd><a href="tel:+46722776201">072-277 62 01</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+46733999830">073-399 98 30</a></dd></div>
+            <div><dt>E-post</dt><dd><a href="mailto:bobo@totalrelining.se">bobo@totalrelining.se</a></dd></div>
+          </dl>
+        </div>
         <form id="inquiry" hidden>
           <label>Namn<input name="person" autocomplete="name" maxlength="70" required></label>
           <label>Ort<input name="town" autocomplete="address-level2" maxlength="60" required></label>
           <label>Telefon eller mejladress<input name="reply" maxlength="90" required></label>
-          <label>Vad behöver du hjälp med?<textarea name="need" maxlength="400" rows="4" placeholder="Till exempel återkommande stopp i en villa i Täby" required></textarea></label>
-          <button class="button" type="submit">Skapa mejl till Bobo</button>
-          <small>Förfrågan öppnas i ditt mejlprogram. Kontrollera uppgifterna och tryck på Skicka där.</small>
+          <label>Vad behöver du hjälp med?<textarea name="need" maxlength="400" rows="3" placeholder="Vi har återkommande stopp i köket …" required></textarea></label>
+          <button class="button" type="submit">Fortsätt till mejl</button>
+          <small>Du granskar och skickar förfrågan i ditt mejlprogram.</small>
           <div id="fallback" hidden role="status">Öppnas inget mejl? Kopiera texten och mejla bobo@totalrelining.se.<textarea readonly aria-label="Din offertförfrågan" rows="5"></textarea></div>
         </form>
       </div>
@@ -302,7 +313,7 @@
         }
       }
       const data = new FormData(inquiry);
-      const body = ['Hej Bobo!', '', data.get('need').trim(), '', 'Ort: ' + data.get('town').trim(), 'Namn: ' + data.get('person').trim(), 'Kontakt: ' + data.get('reply').trim()].join('\r\n');
+      const body = ['Hej!', '', data.get('need').trim(), '', 'Ort: ' + data.get('town').trim(), 'Namn: ' + data.get('person').trim(), 'Kontakt: ' + data.get('reply').trim()].join('\r\n');
       fallback.querySelector('textarea').value = body;
       fallback.hidden = false;
       location.href = 'mailto:bobo@totalrelining.se?subject=' + encodeURIComponent('Offertförfrågan') + '&body=' + encodeURIComponent(body);
