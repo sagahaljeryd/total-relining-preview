@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Total Relining hjälper villaägare, bostadsrättsföreningar och fastighetsägare med relining och rörinspektion i Storstockholm.">
-  <title>Total Relining | Ett smartare sätt att förnya avloppen</title>
+  <meta name="description" content="Återkommande stopp eller slitna avloppsrör? Vi hjälper dig med rörinspektion, spolning och relining med foder i Storstockholm. Kontakta oss för offert.">
+  <title>Relining med foder och rörinspektion i Stockholm | Total Relining</title>
   <style>
     :root{--ink:#153b65;--deep:#0d2744;--green:#164f85;--lime:#e8f2f9;--paper:#f8fafc;--white:#fff;--line:#d7e2eb;--muted:#586d7d;--orange:#ed6b2e}
     *{box-sizing:border-box}
@@ -207,7 +207,20 @@
     @media(max-width:850px){.wrap{width:min(100% - 48px,1360px)}.nav-links{gap:18px}.hero-copy{padding:145px 7% 75px}.section-heading{grid-template-columns:1fr;gap:15px}.section-heading p{margin-left:0}.about-grid{gap:7%}}
     @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:74px}.brand-name{font-size:18px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:13px;font-size:11px}.hero-grid{min-height:620px}.hero-copy{padding:145px 24px 65px}.hero-copy>p{font-size:15px}h1{font-size:48px}.hero-actions{gap:20px}.hero-bottom{width:calc(100% - 36px);gap:10px;line-height:1.6}.services,.audience{padding:75px 0}.cards{grid-template-columns:1fr;gap:14px}.card-summary{min-height:0;padding:24px}.card-top{margin-bottom:25px}.card h3{font-size:21px}.card-action{padding-top:20px}.card-details{padding:0 24px 22px}.about{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:45px}.about-visual{min-height:300px}.audience-grid{grid-template-columns:1fr;gap:35px}.contact{padding:65px 0}.contact-grid{align-items:flex-start;flex-direction:column}.contact-actions{width:100%;flex-direction:column;align-items:stretch}.contact-actions .button{width:100%}.footer-main,.footer-bottom{flex-direction:column}.footer-main{padding-bottom:35px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.reveal-ready,.cards.reveal-ready{opacity:1;transform:none}.hero-animate .hero-copy > *{animation:none}.hero-grid::before{transform:none;will-change:auto}}
+  @media(min-width:601px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .hero-actions{flex-wrap:wrap}
+    section[id]{scroll-margin-top:85px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+    .contact-actions{margin-top:24px;align-items:flex-start;flex-direction:column}
+    .contact .button{background:var(--ink);border:0;cursor:pointer;white-space:normal;height:auto;min-height:48px;overflow-wrap:anywhere}
+    #inquiry:not([hidden]){display:grid;gap:16px;background:white;border-radius:16px;padding:clamp(18px,3vw,40px);min-width:0;grid-template-columns:minmax(0,1fr)}
+    #inquiry label{font-size:15px;font-weight:bold}
+    #inquiry :is(input,textarea){display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #91a8ba;border-radius:6px;color:var(--deep);font:16px/1.4 Arial,sans-serif;resize:vertical}
+    #inquiry small,#fallback{line-height:1.55;overflow-wrap:anywhere}
+    @media(max-width:850px){.contact-grid{grid-template-columns:minmax(0,1fr)}.audience-grid,.about-grid{grid-template-columns:1fr;gap:35px}}
+    @media(max-width:420px){h1{font-size:clamp(32px,9.7vw,41px)}.hero-copy{padding-inline:18px}.contact .button{padding-inline:12px}.audience-item h3{overflow-wrap:anywhere}}
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Plumber","name":"Total Relining","telephone":"+46722776201","email":"bobo@totalrelining.se","areaServed":"Storstockholm","hasOfferCatalog":{"@type":"OfferCatalog","name":"Tjänster","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Relining med foder"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Rörinspektion och spolning"}}]}}</script>
 </head>
 <body>
   <header>
@@ -223,8 +236,8 @@
           <div class="hero-copy">
             <div class="eyebrow">Relining i Storstockholm</div>
             <h1>Förnya avloppsrören utan omfattande <em>rivning.</em></h1>
-            <p>Vi hjälper villaägare, bostadsrättsföreningar och fastighetsägare med relining, rörinspektion och spolning i Storstockholm. Vid relining förnyas rören inifrån, så att du kan bo kvar under arbetet.</p>
-            <div class="hero-actions"><a class="button" href="#kontakt">Prata med oss</a><a class="text-link" href="#om">Läs mer om relining</a></div>
+            <p>Återkommande stopp eller gamla avloppsrör? Vi undersöker orsaken med kamera. Om rören går att renovera inifrån kan vi ge dem en ny insida med foder.</p>
+            <div class="hero-actions"><a class="button" href="#kontakt">Be om offert</a><a class="text-link" href="tel:+46722776201">Ring Bobo</a></div>
           </div>
         </div>
         <div class="hero-bottom"><span><b>En lösning för hela fastigheten.</b> Från villa till flerfamiljshus.</span></div>
@@ -232,11 +245,10 @@
     </section>
     <section class="services" id="tjanster">
       <div class="wrap">
-        <div class="section-heading"><div><div class="eyebrow">Det här hjälper vi dig med</div><h2>Vi tar hand om<br>det som inte syns.</h2></div><p>Från första inspektion till förnyade rör. Vi hjälper dig att förstå skicket på dina avlopp och hitta en väg framåt.</p></div>
+        <div class="section-heading"><div><div class="eyebrow">Våra två tjänster</div><h2>Vad behöver du<br>hjälp med?</h2></div><p>Vet du redan att rören är slitna? Läs om relining med foder. Om du är osäker på vad som orsakar problemen börjar vi med en rörinspektion.</p></div>
         <div class="cards">
-          <details class="card"><summary class="card-summary"><div class="card-top"><span>01 / FÖRNYA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></div></div><h3>Relining med strumpmetoden</h3><p>Vi förnyar rören inifrån utan omfattande rivning.</p><div class="card-action"><span>Läs mer</span></div></summary><div class="card-details"><p>Efter en inspektion rengörs röret och förbereds för infodring. En flexibel, resinimpregnerad strumpa förs in och formas mot rörets insida. När materialet härdat bildas ett nytt skikt i det befintliga röret.</p><p>Metoden kan vara ett alternativ när rören är slitna men fortfarande lämpar sig för relining. Förutsättningarna bedöms från fall till fall efter inspektion.</p></div></details>
-          <details class="card"><summary class="card-summary"><div class="card-top"><span>02 / FÖRSTÄRKA</span><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 5v8a6 6 0 0 0 6 6h8M9 5v8a2 2 0 0 0 2 2h8M13 5v6h6"/></svg></div></div><h3>Grenrör &amp; fräsning</h3><p>Vi rengör rören och åtgärdar grenrör och skarvar där det behövs.</p><div class="card-action"><span>Läs mer</span></div></summary><div class="card-details"><p>Beläggningar och hinder kan tas bort genom rengöring och fräsning, så att rören blir lättare att undersöka och förbereda. Grenrör och skarvar kan behöva särskild förstärkning som en del av en relining.</p><p>Vilken åtgärd som passar beror på rörens material, skick och utformning. Därför börjar arbetet med att undersöka rören och bedöma behovet.</p></div></details>
-          <details class="card"><summary class="card-summary"><div class="card-top"><span>03 / UNDERSÖKA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5M8 10h4M10 8v4"/></svg></div></div><h3>Rörinspektion &amp; spolning</h3><p>Vi undersöker avloppet med kamera och hjälper till med spolning.</p><div class="card-action"><span>Läs mer</span></div></summary><div class="card-details"><p>En kamerainspektion visar rörens skick och kan hjälpa till att lokalisera sprickor, förskjutningar eller stopp. Det ger ett bättre underlag för att planera nästa steg.</p><p>Spolning kan användas för att rensa rören från avlagringar och lösa stopp. Om problemen återkommer kan en inspektion hjälpa till att hitta orsaken.</p></div></details>
+          <details class="card"><summary class="card-summary"><div class="card-top"><span>01 / FÖRNYA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/></svg></div></div><h3>Relining med foder</h3><p>Vi förnyar rören inifrån utan omfattande rivning.</p><div class="card-action"><span>Läs mer</span></div></summary><div class="card-details"><p>Vi undersöker rören och bedömer om de passar för relining. Vid behov fräser vi bort beläggningar och förstärker anslutningar vid grenrör.</p><p>Efter rengöring får det befintliga röret en ny insida med foder.</p></div></details>
+          <details class="card"><summary class="card-summary"><div class="card-top"><span>02 / UNDERSÖKA</span><div class="icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5M8 10h4M10 8v4"/></svg></div></div><h3>Rörinspektion &amp; spolning</h3><p>Vi söker orsaken till återkommande stopp med kamera och spolar rent vid behov.</p><div class="card-action"><span>Läs mer</span></div></summary><div class="card-details"><p>En kamerainspektion visar rörens skick och kan hjälpa till att lokalisera sprickor, förskjutningar eller stopp. Det ger ett bättre underlag för att planera nästa steg.</p><p>Spolning kan användas för att rensa rören från avlagringar och lösa stopp. Om problemen återkommer kan en inspektion hjälpa till att hitta orsaken.</p></div></details>
         </div>
       </div>
     </section>
@@ -250,18 +262,52 @@
           <div class="media-frame" aria-hidden="true"></div>
           <div class="media-title"><span>FÖR FRAMTIDENS FASTIGHETER</span><strong>Under ytan.<br>För en enklare vardag.</strong></div>
         </div>
-        <div class="about-copy"><div class="eyebrow">Vad är relining?</div><h2>En ny insida.<br>En enklare vardag.</h2><p>Relining innebär att avloppsrören förnyas från insidan i stället för att bytas ut genom omfattande rivning. Med strumpmetoden förs ett flexibelt material in i det befintliga röret och formas mot dess insida. När materialet har härdat bildas ett nytt skikt i röret.</p><p>Först undersöks rörens skick för att se vilken åtgärd som passar. Om relining är lämpligt kan arbetet ofta göras med mindre ingrepp i fastigheten, och de boende kan i många fall bo kvar under arbetet.</p><div class="benefits"><div class="benefit"><span>•</span> Befintliga rör förnyas inifrån</div><div class="benefit"><span>•</span> Mindre behov av omfattande rivning</div><div class="benefit"><span>•</span> Bo kvar under arbetets gång</div></div></div>
+        <div class="about-copy"><div class="eyebrow">Vad är relining?</div><h2>En ny insida.<br>En enklare vardag.</h2><p>Relining innebär att avloppsrören förnyas från insidan i stället för att bytas ut genom omfattande rivning. Vi använder foder som bildar en ny insida i det befintliga röret.</p><p>Först undersöks rörens skick för att se vilken åtgärd som passar. Om relining är lämpligt kan arbetet ofta göras med mindre ingrepp i fastigheten, och de boende kan i många fall bo kvar under arbetet.</p><div class="benefits"><div class="benefit"><span>•</span> Befintliga rör förnyas inifrån</div><div class="benefit"><span>•</span> Mindre behov av omfattande rivning</div><div class="benefit"><span>•</span> Bo kvar under arbetets gång</div></div></div>
       </div>
     </section>
     <section class="audience" id="for-dig">
       <div class="wrap audience-grid"><div class="audience-intro"><div class="eyebrow">För fastigheter i alla storlekar</div><h2>Rätt hjälp, oavsett fastighet.</h2><p>Vi utgår från Sollentuna och hjälper kunder i hela Storstockholm med sina avloppsrör.</p></div>
-        <div class="audience-list"><div class="audience-item"><span>01</span><div><h3>Villaägare</h3><p>Ta hand om husets avlopp med en lösning som gör det möjligt att bo kvar. ROT-avdrag kan vara aktuellt enligt gällande regler.</p></div></div><div class="audience-item"><span>02</span><div><h3>Bostadsrättsföreningar</h3><p>Förnya avloppsrören och låt de boende fortsätta sin vardag under arbetet.</p></div></div><div class="audience-item"><span>03</span><div><h3>Fastighetsägare</h3><p>Från kamerainspektion till åtgärd hjälper vi dig att ta hand om fastighetens avloppssystem.</p></div></div></div>
+        <div class="audience-list"><div class="audience-item"><span>01</span><div><h3>Villaägare</h3><p>Rinner vattnet undan långsamt trots att du rensat avloppet? Vi undersöker var problemet sitter.</p></div></div><div class="audience-item"><span>02</span><div><h3>Bostadsrättsföreningar</h3><p>Vi hjälper styrelsen att bedöma stammarnas skick och vilka åtgärder som behövs i huset.</p></div></div><div class="audience-item"><span>03</span><div><h3>Fastighetsägare och fastighetsbolag</h3><p>Vi undersöker återkommande fel så att ni kan prioritera underhållet i era fastigheter.</p></div></div>
+          <div class="audience-item"><span>04</span><div><h3>Kommuner och allmännyttan</h3><p>Planerar ni underhåll av kommunala fastigheter eller hyresbostäder? Kontakta oss om rörinspektion och relining i ert bestånd.</p></div></div></div>
       </div>
     </section>
-    <section class="contact" id="kontakt"><div class="wrap contact-grid"><div><div class="eyebrow">Låt oss prata om dina rör</div><h2>Redo att ta nästa steg?</h2><p>Berätta om din fastighet och vad du behöver hjälp med.</p></div><div class="contact-actions"><a class="button" href="tel:0722776201">Ring Bobo · 072-277 62 01</a><a class="button" href="tel:+46733999830">Ring Eskinder · 073-399 98 30</a><a class="button contact-email" href="mailto:bobo@totalrelining.se">Maila bobo@totalrelining.se</a></div></div></section>
+    <section class="contact" id="kontakt"><div class="wrap contact-grid"><div><div class="eyebrow">Låt oss prata om dina rör</div><h2>Be om offert</h2><p>Beskriv problemet eller ring oss direkt. Du behöver inte veta vilken tjänst du behöver.</p><div class="contact-actions"><a class="button" href="tel:+46722776201">Ring Bobo · 072-277 62 01</a><a class="button" href="tel:+46733999830">Ring Eskinder · 073-399 98 30</a><a class="button contact-email" href="mailto:bobo@totalrelining.se">Mejla bobo@totalrelining.se</a></div></div>
+        <form id="inquiry" hidden>
+          <label>Namn<input name="person" autocomplete="name" maxlength="70" required></label>
+          <label>Ort<input name="town" autocomplete="address-level2" maxlength="60" required></label>
+          <label>Telefon eller mejladress<input name="reply" maxlength="90" required></label>
+          <label>Vad behöver du hjälp med?<textarea name="need" maxlength="400" rows="4" placeholder="Till exempel återkommande stopp i en villa i Täby" required></textarea></label>
+          <button class="button" type="submit">Skapa mejl till Bobo</button>
+          <small>Förfrågan öppnas i ditt mejlprogram. Kontrollera uppgifterna och tryck på Skicka där.</small>
+          <div id="fallback" hidden role="status">Öppnas inget mejl? Kopiera texten och mejla bobo@totalrelining.se.<textarea readonly aria-label="Din offertförfrågan" rows="5"></textarea></div>
+        </form>
+      </div>
+    </section>
   </main>
-  <footer><div class="wrap"><div class="footer-main"><a class="brand" href="#start" aria-label="Total Relining AB, till startsidan"><span class="brand-mark" aria-hidden="true"><img src="TR_logo.png" alt="" width="1536" height="1024"></span><span class="brand-name">TOTAL<span>RELINING AB</span></span></a><div class="footer-details"><strong>Kontakt</strong><a href="tel:0722776201">Bobo · 072-277 62 01</a><br><a href="tel:+46733999830">Eskinder · 073-399 98 30</a><br><a href="mailto:bobo@totalrelining.se">bobo@totalrelining.se</a><br>Sollentuna · Storstockholm</div><div class="footer-details"><strong>Utforska</strong><a href="#tjanster">Våra tjänster</a><br><a href="#om">Om relining</a></div></div><div class="footer-bottom"><span>© Total Relining Oromia AB · Org.nr 559591-5082</span><span>En demo för Total Relining</span></div></div></footer>
+  <footer><div class="wrap"><div class="footer-main"><a class="brand" href="#start" aria-label="Total Relining AB, till startsidan"><span class="brand-mark" aria-hidden="true"><img src="TR_logo.png" alt="" width="1536" height="1024"></span><span class="brand-name">TOTAL<span>RELINING AB</span></span></a><div class="footer-details"><strong>Kontakt</strong><a href="tel:+46722776201">Bobo · 072-277 62 01</a><br><a href="tel:+46733999830">Eskinder · 073-399 98 30</a><br><a href="mailto:bobo@totalrelining.se">bobo@totalrelining.se</a><br>Sollentuna · Storstockholm</div><div class="footer-details"><strong>Utforska</strong><a href="#tjanster">Våra tjänster</a><br><a href="#om">Om relining</a></div></div><div class="footer-bottom"><span>© Total Relining Oromia AB · Org.nr 559591-5082</span><span>En demo för Total Relining</span></div></div></footer>
   <script>
+    const inquiry = document.querySelector('#inquiry');
+    const fallback = document.querySelector('#fallback');
+    inquiry.addEventListener('input', event => {
+      event.target.setCustomValidity('');
+      fallback.hidden = true;
+    });
+    inquiry.addEventListener('submit', event => {
+      event.preventDefault();
+      for (const field of inquiry.querySelectorAll('[required]')) {
+        if (!field.value.trim()) {
+          field.setCustomValidity('Fyll i det här fältet.');
+          field.reportValidity();
+          return;
+        }
+      }
+      const data = new FormData(inquiry);
+      const body = ['Hej Bobo!', '', data.get('need').trim(), '', 'Ort: ' + data.get('town').trim(), 'Namn: ' + data.get('person').trim(), 'Kontakt: ' + data.get('reply').trim()].join('\r\n');
+      fallback.querySelector('textarea').value = body;
+      fallback.hidden = false;
+      location.href = 'mailto:bobo@totalrelining.se?subject=' + encodeURIComponent('Offertförfrågan') + '&body=' + encodeURIComponent(body);
+    });
+    inquiry.hidden = false;
     const hero = document.querySelector('.hero-grid');
     const heroMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     if (!heroMotion.matches) hero.classList.add('hero-animate');
